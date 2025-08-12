@@ -23,7 +23,7 @@ const Index = () => {
           >
             <div onClick={()=> dispatch(removeItem(item))} className="absolute top-3 right-4 text-[25px] flex items-center gap-4 text-gray-500">
               <RiDeleteBin6Fill/>
-              <p>Yo'q qilish</p>
+              <p>delet</p>
             </div>
             <div className="w-[15%] h-56 flex items-center justify-center">
               <img
